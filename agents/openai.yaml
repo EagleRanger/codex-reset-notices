@@ -1,0 +1,4 @@
+interface:
+  display_name: "Codex 重置提醒"
+  short_description: "区分官方发卡、套餐范围和账户周额度更新，生成可核验的去重通知"
+  default_prompt: "使用 $codex-reset-notices 核对重置公告和账户观测，输出应提示的事件及证据。"

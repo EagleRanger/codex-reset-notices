@@ -1,0 +1,8 @@
+{
+  "version": "1.0.0",
+  "name": "codex-reset-notices",
+  "entry": "SKILL.md",
+  "repository": "EagleRanger/codex-reset-notices",
+  "node_minimum": 22,
+  "network_or_delivery_by_default": false
+}
