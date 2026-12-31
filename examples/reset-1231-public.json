@@ -1,0 +1,116 @@
+{
+  "signals": [
+    {
+      "eventId": "tibo:2138509638547222619",
+      "category": "reset_hint",
+      "classificationVersion": 5,
+      "fallbackVerified": false,
+      "title": "Tomorrow = Reset",
+      "body": "Tomorrow = Reset",
+      "rootEventId": "tibo:2138509638547222619",
+      "context": [],
+      "url": "https://x.com/thsottiaux/status/2138509638547222619",
+      "publishedAt": "2026-12-31T05:36:44.074Z",
+      "association": null,
+      "parent": null
+    },
+    {
+      "eventId": "tibo:2138488687654748540",
+      "category": "reset_scheduled",
+      "classificationVersion": 9,
+      "fallbackVerified": true,
+      "title": "I want to say that we’re sorry.\n\nThe amount of stuff we shipped in December is something we should have been way more transparent about.\n\nShipping GPT-6.3 Astra",
+      "body": "I want to say that we’re sorry.\n\nThe amount of stuff we shipped in December is something we should have been way more transparent about.\n\nShipping GPT-6.3 Astra, native audio and video understanding, Persistent mode in Codex, Skydive, GPT-Live-1.2 and GPT-Ada all within a couple of weeks was excessive. Whatever our reasons were.\n\nWe gave you 3X the usage on Astra. I then noticed that number was going down as you used it and intervened on several occasions.\n\nYou shouldn’t have to turn on notifications on X to understand whether you’re going to bed tonight.\n\nI don’t think that’s right and you deserve a better developer experience.\n\nMany of you have asked how this happened. Humans here decide when to reset your rate limits. In this particular case, that human was me.\n\nHaving reviewed the logs, I can confirm the rate limit worked exactly as intended until I disabled it.\n\nI know some of you trust me less now when I say that was the last reset of the year. I get it and an apology won’t fix that alone.\n\nIn the interest of full transparency, at the time of announcing the last reset of the year, I had already scheduled another one. See you tomorrow.",
+      "rootEventId": "tibo:2138488687654748540",
+      "context": [],
+      "url": "https://x.com/thsottiaux/status/2138488687654748540",
+      "publishedAt": "2026-12-31T04:13:28.992Z",
+      "association": null,
+      "parent": null,
+      "dot": {
+        "source": "dot",
+        "scope": "unspecified",
+        "historical": true,
+        "evidence": [
+          "https://didcodexreset.com/history/1798690408000.html",
+          "https://quotawire.com/"
+        ],
+        "relation": null
+      }
+    },
+    {
+      "eventId": "tibo:2137685978311720999",
+      "category": "reset_scheduled",
+      "classificationVersion": 9,
+      "fallbackVerified": true,
+      "title": "We thought about shipping some spyware, but instead we're going to stick to the script and ship a reset by 4pm PST. Enjoy.",
+      "body": "We thought about shipping some spyware, but instead we're going to stick to the script and ship a reset by 4pm PST. Enjoy.",
+      "rootEventId": "tibo:2137685978311720999",
+      "context": [],
+      "url": "https://x.com/thsottiaux/status/2137685978311720999",
+      "publishedAt": "2026-12-28T23:03:48.171Z",
+      "association": null,
+      "parent": null,
+      "dot": {
+        "source": "dot",
+        "scope": "unspecified",
+        "historical": true,
+        "evidence": [
+          "https://didcodexreset.com/history/1798499028000.html",
+          "https://limitreset.net/codex/reset/external-2137685978311720999",
+          "https://quotawire.com/"
+        ],
+        "relation": null
+      }
+    }
+  ],
+  "dotObservedAt": "2026-12-31T06:01:19.888Z",
+  "dotRows": [
+    {
+      "id": "2137685978311720999",
+      "url": "https://x.com/thsottiaux/status/2137685978311720999",
+      "verified": true,
+      "author": "thsottiaux",
+      "publishedAt": "2026-12-28T23:03:48.171Z",
+      "text": "We thought about shipping some spyware, but instead we're going to stick to the script and ship a reset by 4pm PST. Enjoy.",
+      "parent": null,
+      "type": "direct_reset",
+      "phase": "announced",
+      "scope": "unspecified",
+      "historical": true,
+      "evidence": [
+        "https://didcodexreset.com/history/1798499028000.html",
+        "https://limitreset.net/codex/reset/external-2137685978311720999",
+        "https://quotawire.com/"
+      ]
+    },
+    {
+      "id": "2138488687654748540",
+      "url": "https://x.com/thsottiaux/status/2138488687654748540",
+      "author": "thsottiaux",
+      "verified": true,
+      "text": "I want to say that we’re sorry.\n\nThe amount of stuff we shipped in December is something we should have been way more transparent about.\n\nShipping GPT-6.3 Astra, native audio and video understanding, Persistent mode in Codex, Skydive, GPT-Live-1.2 and GPT-Ada all within a couple of weeks was excessive. Whatever our reasons were.\n\nWe gave you 3X the usage on Astra. I then noticed that number was going down as you used it and intervened on several occasions.\n\nYou shouldn’t have to turn on notifications on X to understand whether you’re going to bed tonight.\n\nI don’t think that’s right and you deserve a better developer experience.\n\nMany of you have asked how this happened. Humans here decide when to reset your rate limits. In this particular case, that human was me.\n\nHaving reviewed the logs, I can confirm the rate limit worked exactly as intended until I disabled it.\n\nI know some of you trust me less now when I say that was the last reset of the year. I get it and an apology won’t fix that alone.\n\nIn the interest of full transparency, at the time of announcing the last reset of the year, I had already scheduled another one. See you tomorrow.",
+      "publishedAt": "2026-12-31T04:13:28.992Z",
+      "type": "direct_reset",
+      "phase": "announced",
+      "scope": "unspecified",
+      "historical": true,
+      "parent": null,
+      "evidence": [
+        "https://didcodexreset.com/history/1798690408000.html",
+        "https://quotawire.com/"
+      ]
+    }
+  ],
+  "mirrorFalseLabel": {
+    "id": "2138509895813218755",
+    "publishedAt": "2026-12-31T05:37:45.411Z",
+    "source": "https://tiboreset.com/X-posts",
+    "mirrorBody": "Also, used to love watching your stream. Thanks for all the great hours of fun.",
+    "wrongIndex": "https://quotawire.com/",
+    "wrongLabel": "landed Dec 31 05:37 UTC",
+    "wrongSummary": "Extra reset. Also, used to love watching your stream.",
+    "trust": "public mirror only; not original X verification",
+    "timeBasis": "snowflake timestamp from public linked ID; not X original proof"
+  }
+}
